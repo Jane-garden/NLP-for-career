@@ -1,0 +1,311 @@
+[
+  {
+    "category": "automation testing",
+    "num_resumes": 26,
+    "num_skills": 602,
+    "skills": [
+      "c++",
+      "python",
+      "sql server",
+      "mysql network protocols tcp",
+      "basic autocad and eplan.",
+      "java",
+      "c++ scripting languages html",
+      "javascript operating system windows domain insurance",
+      "core java automation testing tool",
+      "ms sql server 2000"
+    ]
+  },
+  {
+    "category": "blockchain",
+    "num_resumes": 40,
+    "num_skills": 864,
+    "skills": [
+      "postgresql",
+      "mysql enthusiastic to learn new technologies aws",
+      "docker",
+      "c++",
+      "python",
+      "mysql",
+      "java. about project",
+      "c++ java operating systems",
+      "oracle sql database",
+      "my sql",
+      "postgresql markup scripting",
+      "javascript php",
+      "java"
+    ]
+  },
+  {
+    "category": "business analyst",
+    "num_resumes": 28,
+    "num_skills": 512,
+    "skills": [
+      "java",
+      "unix linux",
+      "c++ web languages",
+      "javascript",
+      "autocad",
+      "sql testing tool",
+      "sql"
+    ]
+  },
+  {
+    "category": "data science",
+    "num_resumes": 40,
+    "num_skills": 836,
+    "skills": [
+      "sql",
+      "python",
+      "python-",
+      "python pandas",
+      "java",
+      "javascript",
+      "mysql",
+      "sqlserver",
+      "hbase",
+      "tableau.",
+      "kafka",
+      "python flask",
+      "docker",
+      "aws-",
+      "programming in-python",
+      "python and java",
+      "python webframework-django",
+      "mysql-basics",
+      "python software packages interpreters-anaconda",
+      "python2",
+      "python3",
+      "java ide-eclipse operating systems windows",
+      "debian-kali linux education details",
+      "tableau",
+      "c#",
+      "java-",
+      "matlab",
+      "programming languages python"
+    ]
+  },
+  {
+    "category": "database",
+    "num_resumes": 33,
+    "num_skills": 738,
+    "skills": [
+      "sql",
+      "mysql",
+      "linux",
+      "archive",
+      "idera sql safe",
+      "sql server profiler",
+      "sql pack databasesms sql server 2016",
+      "netezza microsoft azure education details",
+      "postgresql database administration itskills sql oracle 10g",
+      "postgresql windows",
+      "linux putty education details",
+      "plsql",
+      "sqlplus",
+      "sql developer",
+      "ms sql server 2000",
+      "sql profiler",
+      "sql lite speed. company name",
+      "sql oracle v10",
+      "python"
+    ]
+  },
+  {
+    "category": "devops engineer",
+    "num_resumes": 55,
+    "num_skills": 1313,
+    "skills": [
+      "javascript",
+      "java",
+      "mysql",
+      "sql",
+      "javaee",
+      "matlab",
+      "core java version controls",
+      "ms sql and oracle pl",
+      "escalation management ssrs",
+      "tableau",
+      "ibm td platform python devops",
+      "quality assurance visual basic 6.0 ms-sql server",
+      "python"
+    ]
+  },
+  {
+    "category": "dotnet developer",
+    "num_resumes": 28,
+    "num_skills": 824,
+    "skills": [
+      "javascript",
+      "c#.net",
+      "c#",
+      "c++",
+      "sql server 2005",
+      "sql server 14",
+      "sql server description",
+      "css browser scripting javascript",
+      "sql server 2012 technology",
+      "sql server 2012 operating system",
+      "c#.net â web technologies",
+      "sql server 2014 â ide"
+    ]
+  },
+  {
+    "category": "electrical engineering",
+    "num_resumes": 30,
+    "num_skills": 648,
+    "skills": []
+  },
+  {
+    "category": "etl developer",
+    "num_resumes": 40,
+    "num_skills": 584,
+    "skills": [
+      "etl",
+      "sql",
+      "plsql bi tools",
+      "etl. bi tools -informatica 9x education details"
+    ]
+  },
+  {
+    "category": "hadoop",
+    "num_resumes": 42,
+    "num_skills": 906,
+    "skills": [
+      "hadoop",
+      "scala",
+      "python",
+      "core java",
+      "-linux-",
+      "tableau",
+      "spark",
+      "core java and have an idea on scala databases",
+      "mysql",
+      "sqlserver nosql - hbase",
+      "apache hadoop",
+      "sql technologies hive",
+      "c++",
+      "java",
+      "javascript",
+      "python databases",
+      "oracle pl-sql",
+      "my-sql",
+      "hbase",
+      "hive",
+      "spark-core",
+      "core-java",
+      "sql",
+      "plsql",
+      "etl"
+    ]
+  },
+  {
+    "category": "java developer",
+    "num_resumes": 84,
+    "num_skills": 1752,
+    "skills": [
+      "java",
+      "mysql",
+      "javascript",
+      "c++",
+      "azureweb suntechnologies services",
+      "restapi. scripting javascript",
+      "json. opensourcetechnologies php. database mssql",
+      "azurewebservices",
+      "linux",
+      "windows linux. packages",
+      "my sql postgresql.education details",
+      "sql",
+      "ms-sql",
+      "c++-",
+      "java-",
+      "javascript-",
+      "java backend",
+      "mysql company",
+      "mysql education details",
+      "java script",
+      "my sql concepts",
+      "core java",
+      "advance java development tool",
+      "java servlet",
+      "mysql. ide and tool",
+      "java operating system",
+      "linux centos 6.6 databases",
+      "my sql and derby embedded db ide"
+    ]
+  },
+  {
+    "category": "mechanical engineer",
+    "num_resumes": 40,
+    "num_skills": 784,
+    "skills": [
+      "autocad"
+    ]
+  },
+  {
+    "category": "network security engineer",
+    "num_resumes": 25,
+    "num_skills": 520,
+    "skills": [
+      "linux"
+    ]
+  },
+  {
+    "category": "pmo",
+    "num_resumes": 30,
+    "num_skills": 490,
+    "skills": []
+  },
+  {
+    "category": "python developer",
+    "num_resumes": 48,
+    "num_skills": 1128,
+    "skills": [
+      "python",
+      "mysql",
+      "tensorflow",
+      "c++",
+      "languages python python framework django",
+      "drf databases mysql",
+      "sqlite"
+    ]
+  },
+  {
+    "category": "sap developer",
+    "num_resumes": 24,
+    "num_skills": 392,
+    "skills": [
+      "etl data warehousing sql",
+      "pl sql basic core java basic python tools",
+      "sqleducation"
+    ]
+  },
+  {
+    "category": "testing",
+    "num_resumes": 70,
+    "num_skills": 1170,
+    "skills": [
+      "java.",
+      "linux",
+      "matlab",
+      "mysql",
+      "sql",
+      "java"
+    ]
+  },
+  {
+    "category": "web designing",
+    "num_resumes": 45,
+    "num_skills": 702,
+    "skills": [
+      "photoshop",
+      "sass",
+      "javascript. software",
+      "javascript.",
+      "java basic web technologies",
+      "javascript",
+      "illustrator databases",
+      "mysql5.0 ide tools"
+    ]
+  }
+]
